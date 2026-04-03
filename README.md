@@ -2,6 +2,7 @@
 
 This changelog highlights how ViewLoop is evolving to help creators break out of 0 views, get real human traffic, and turn each upload into meaningful momentum. Use it to understand what’s new in the product, what’s changed in the growth funnel, and which parts of the site now do the heaviest lifting for discovery and conversion. To see the main funnel in action, visit `https://xpscommerce.com/youtube-views`.
 
+
 ### [Unreleased] – Latest on `main`
 
 #### Blog system – articles, routing, and content
